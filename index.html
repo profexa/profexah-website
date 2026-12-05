@@ -3,259 +3,549 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> - Personal Hub</title>
+  <meta name="theme-color" content="#101411">
+  <meta name="description" content="PROFEXAH — IT support, cybersecurity projects, and expert FreeCAD and AutoCAD design.">
+  <title>PROFEXAH — IT, Security &amp; CAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-  <header class="navbar">
-    <div class="logo">PROFEXAH</div>
-    <nav class="nav-links">
-      <a href="#home" class="active">Home</a>
-      <a href="#about">About</a>
-      <a href="#links">Links</a>
-      <a href="#projects">Projects</a>
-      <a href="#career">Career</a>
-      <a href="#blog">Blog</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="PROFEXAH home">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span>PROFE<span class="brand-accent">X</span>AH</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#resume">Profile</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#opportunities">Opportunities</a>
+      <a href="#careers">Careers</a>
+      <a href="#products">Products</a>
+      <a class="nav-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
     </nav>
-    <div class="theme-toggle">
-      <i class="fa-solid fa-moon"></i>
-      <i class="fa-solid fa-sun"></i>
-    </div>
   </header>
 
-  <main class="container">
-    <section id="home" class="hero-section">
-      <div>
-        <h1>Hello, I'm PROFEXAH</h1>
-        <p>Your personal gateway to my digital world</p>
-        <a href="#links" class="btn-primary">Explore My Links</a>
+  <main id="main">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> IT · COMPUTER SCIENCE · CAD</p>
+        <h1>Technical expertise.<br><span>Built for what's next.</span></h1>
+        <p class="hero-name">Charles Muya Mutuku</p>
+        <p class="hero-intro">Enterprise IT support, hands-on security projects, and precise technical design—combining practical troubleshooting with clear, well-documented work.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#expertise">Explore expertise <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#products">Browse products <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> IT SUPPORT · CYBERSECURITY · CAD DESIGN</div>
       </div>
-      <div class="hero-image">
-        <div class="profile-card">
-          <div class="profile-image icon">
-            <i class="fa-solid fa-user"></i>
-          </div>
-          <h3>PROFEXAH</h3>
+
+      <div class="hero-art" aria-label="A technical drawing inspired graphic">
+        <div class="art-grid"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="art-core"><span>PX</span></div>
+        <div class="art-label label-top"><span>DESIGN</span><strong>01 / CAD</strong></div>
+        <div class="art-label label-bottom"><span>BUILD</span><strong>02 / IT</strong></div>
+        <span class="art-cross cross-one" aria-hidden="true">+</span>
+        <span class="art-cross cross-two" aria-hidden="true">+</span>
+        <div class="art-caption">THINK CLEAR. BUILD PRECISE.</div>
+      </div>
+
+      <div class="hero-index" aria-hidden="true"><span>01</span><i></i><span>06</span></div>
+    </section>
+
+    <section class="intro section-wrap" aria-labelledby="intro-title">
+      <div class="section-kicker"><span>01</span> THE APPROACH</div>
+      <div class="intro-content">
+        <h2 id="intro-title">From digital systems<br>to detailed designs.</h2>
+        <div>
+          <p>PROFEXAH brings together enterprise IT support, hands-on security projects, and expert-level AutoCAD and FreeCAD design.</p>
+          <a class="text-link" href="#expertise">See what I do <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
-    <section id="about" class="about-section">
-      <div class="section-header">
-        <h2><i class="fa-solid fa-user"></i> About Me</h2>
-      </div>
-      <div class="about-content">
-        <div class="about-text">
-          <p>Welcome to PROFEXAH, your personal website hub! I'm building this site to showcase my journey, projects, and connect with fellow developers and creators.</p>
-          <p>This website serves as a central point linking all my online presence - from GitHub repositories to social media profiles and my personal blog.</p>
-          
-          <h3>💻 Profession & Career</h3>
-          <p><strong>Computer Science & IT Professional</strong></p>
-          <ul>
-            <li>🎯 Specialization: Web Development & Software Engineering</li>
-            <li>🚀 Focus Areas: Full Stack Development, Cloud Technologies</li>
-            <li>📚 Current Learning: Advanced Cybersecurity, Data Analytics</li>
-            <li>🤝 Open to: Collaboration, Freelance Projects, Tech Opportunities</li>
-          </ul>
-          
-          <p>Passionate about building modern, responsive websites and applications. Constantly exploring new technologies and documenting my growth as a developer.</p>
-          <ul>
-            <li>🎯 Passionate about web development and design</li>
-            <li>🚀 Constantly learning new technologies</li>
-            <li>📝 Documenting my growth and projects</li>
-            <li>🤝 Open to collaboration and opportunities</li>
-          </ul>
-        </div>
-        <div class="about-image">
-          <div class="placeholder-image">
-            <i class="fa-solid fa-user-large"></i>
+    <section class="resume section-wrap" id="resume" aria-labelledby="resume-title">
+      <header class="resume-header">
+        <div class="section-kicker"><span>02</span> PROFESSIONAL PROFILE</div>
+        <div class="resume-name-row">
+          <div>
+            <h2 id="resume-title">Professional experience</h2>
+            <p class="resume-role-line">IT Support · Cybersecurity · CAD Design</p>
           </div>
+          <a class="resume-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Muyacharles42%40gmail.com" target="_blank" rel="noopener noreferrer">
+            <span>PROFESSIONAL CONTACT</span>
+            <strong>Muyacharles42@gmail.com</strong>
+            <span class="email-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
+        <p class="resume-summary">IT and CAD professional experienced in supporting enterprise users, troubleshooting endpoint and identity issues, triaging security concerns, and creating precise 2D and 3D designs. Brings hands-on security lab experience, clear client communication, and a focus on reliable, well-documented work.</p>
+        <div class="resume-highlights" aria-label="Career highlights">
+          <div><strong>1,000+</strong><span>enterprise users supported</span></div>
+          <div><strong>100%</strong><span>CSAT across 50+ reviews</span></div>
+          <div><strong>30%</strong><span>increase in wiped-drive output</span></div>
+        </div>
+      </header>
+
+      <section class="resume-block" id="experience" aria-labelledby="experience-title">
+        <div class="resume-section-heading">
+          <div class="section-kicker"><span>01</span> EXPERIENCE</div>
+          <h3 id="experience-title">Professional experience</h3>
+        </div>
+        <div class="experience-list">
+          <article class="experience-entry">
+            <div class="experience-date">SEP 2025 — PRESENT</div>
+            <div class="experience-content">
+              <h4>Service Desk Agent <span>· Hybrid</span></h4>
+              <ul>
+                <li>Provide Tier 1 remote support to 1,000+ enterprise users, troubleshooting Windows and macOS/iOS endpoints, Palo Alto Enterprise VPN, network drives, Okta authentication, TCP/IP, and DNS connectivity.</li>
+                <li>Support endpoint and identity management through Jamf, Microsoft Intune Company Portal and licensing, Active Directory account provisioning, and Microsoft 365 licensing.</li>
+                <li>Triage tickets for potential security threats, document findings, escalate suspicious indicators to the Cybersecurity team, and support information security incident response.</li>
+                <li>Resolve and track requests in Salesforce Service Cloud with clear client communication; maintained 100% satisfaction across 50+ CSAT reviews.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-entry">
+            <div class="experience-date">NOV 2024 — PRESENT</div>
+            <div class="experience-content">
+              <h4>CAD Designer <span>· Cadline Limited</span></h4>
+              <ul>
+                <li>Use three years of expert-level FreeCAD and AutoCAD experience to create precise 2D and 3D models, technical drawings, and design documentation for engineering and manufacturing projects.</li>
+                <li>Collaborate with cross-functional teams to interpret requirements, produce manufacturing-ready files, and meet quality and compliance standards.</li>
+                <li>Manage CAD libraries and project files, support efficient workflows, and maintain version control across design iterations.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-entry">
+            <div class="experience-date">JUN 2024 — JUL 2024</div>
+            <div class="experience-content">
+              <h4>IT Solutions Intern <span>· City Government</span></h4>
+              <ul>
+                <li>Rotated through seven IT departments, including IT Security, IT Operations, GIS, Help Desk, ERP, and Radio, gaining exposure to enterprise systems and cross-functional work.</li>
+                <li>Shadowed cybersecurity professionals and researched security monitoring, SIEM, endpoint security, and vulnerability management tools including CrowdStrike, Qualys, and Okta.</li>
+                <li>Assisted with debugging Python code for a retrieval-augmented generation (RAG) language-model application.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-entry">
+            <div class="experience-date">DEC 2023 — MAY 2024</div>
+            <div class="experience-content">
+              <h4>IT Asset Disposition Technician</h4>
+              <ul>
+                <li>Diagnosed and resolved server issues to reduce client job turnaround while maintaining 100% compliance with NIST-aligned data-destruction standards.</li>
+                <li>Recorded inventory attributes for 2,000+ HDDs and SSDs in Razor ERP for accurate asset tracking.</li>
+                <li>Created and maintained 10+ Excel trackers for inventory and quality assurance, contributing to a 30% increase in wiped-drive output.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume-block" id="projects" aria-labelledby="projects-title">
+        <div class="resume-section-heading">
+          <div class="section-kicker"><span>02</span> SELECTED PROJECTS</div>
+          <h3 id="projects-title">Applied technical work</h3>
+        </div>
+        <div class="resume-project-grid">
+          <article class="resume-project">
+            <span class="project-type">SECURITY OPERATIONS · SIEM</span>
+            <h4>Home Security Operations Center</h4>
+            <p>Built a home SOC lab to practice endpoint monitoring and alert investigation.</p>
+            <ul>
+              <li>Set up Wazuh SIEM on an Ubuntu Linux server to collect logs from a Windows endpoint and configured File Integrity Monitoring.</li>
+              <li>Investigated a FIM alert by analyzing logs and mapped the detection to the MITRE ATT&amp;CK framework.</li>
+            </ul>
+            <div class="career-skills"><span>Wazuh</span><span>Ubuntu</span><span>Windows</span><span>MITRE ATT&amp;CK</span></div>
+          </article>
+          <article class="resume-project">
+            <span class="project-type">CLOUD SECURITY · IAM</span>
+            <h4>AWS IAM Lab</h4>
+            <p>Designed a cloud identity and access lab to evaluate least-privilege controls and audit visibility.</p>
+            <ul>
+              <li>Deployed an AWS IAM architecture with four security groups and role-based access controls for sensitive resources.</li>
+              <li>Enabled CloudTrail and reviewed four simulated authorization attempts to verify access controls, identify misconfigurations, and confirm MFA enforcement.</li>
+            </ul>
+            <div class="career-skills"><span>AWS IAM</span><span>RBAC</span><span>CloudTrail</span><span>MFA</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume-block" aria-labelledby="certifications-title">
+        <div class="resume-section-heading">
+          <div class="section-kicker"><span>03</span> CERTIFICATIONS</div>
+          <h3 id="certifications-title">Certifications</h3>
+        </div>
+        <ul class="certification-list">
+          <li>CompTIA Security+</li>
+          <li>ISC2 Certified in Cybersecurity (CC)</li>
+          <li>CAD Design Certificate — FreeCAD &amp; AutoCAD</li>
+        </ul>
+      </section>
+
+      <section class="resume-block" id="skills" aria-labelledby="skills-title">
+        <div class="resume-section-heading">
+          <div class="section-kicker"><span>04</span> TECHNICAL SKILLS</div>
+          <h3 id="skills-title">Tools and capabilities</h3>
+        </div>
+        <div class="skills-groups">
+          <article class="skill-group">
+            <h4>CAD &amp; Design</h4>
+            <div class="career-skills"><span>FreeCAD · Expert</span><span>AutoCAD · Expert</span><span>3D modeling</span><span>2D drafting</span><span>Technical drawing</span><span>Design documentation</span></div>
+          </article>
+          <article class="skill-group">
+            <h4>Security &amp; Frameworks</h4>
+            <div class="career-skills"><span>MITRE ATT&amp;CK</span><span>NIST-aligned compliance</span><span>IAM / RBAC</span><span>Least privilege</span><span>MFA</span><span>File Integrity Monitoring</span><span>Wazuh</span><span>CrowdStrike</span><span>Splunk · Basic</span><span>Qualys</span></div>
+          </article>
+          <article class="skill-group">
+            <h4>IT &amp; Systems</h4>
+            <div class="career-skills"><span>Windows</span><span>macOS / iOS</span><span>Active Directory</span><span>Okta</span><span>Jamf</span><span>Microsoft Intune</span><span>Microsoft 365</span><span>TCP/IP</span><span>DNS</span><span>Palo Alto VPN</span><span>Razor ERP</span><span>Excel</span></div>
+          </article>
+          <article class="skill-group">
+            <h4>Professional Skills</h4>
+            <div class="career-skills"><span>Technical documentation</span><span>Client communication</span><span>Cross-functional collaboration</span><span>Technical troubleshooting</span></div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="expertise section-wrap" id="expertise" aria-labelledby="expertise-title">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker"><span>03</span> AREAS OF EXPERTISE</div>
+          <h2 id="expertise-title">Skills for real-world work.</h2>
+        </div>
+        <p>Technical range, practical mindset.</p>
+      </div>
+      <div class="expertise-grid">
+        <article class="expertise-card">
+          <div class="card-top"><span class="card-number">01</span><span class="card-symbol" aria-hidden="true">&lt;/&gt;</span></div>
+          <div class="card-art card-art-tech" aria-hidden="true">
+            <div class="cube-scene">
+              <div class="cube">
+                <span class="cube-face cube-front"></span><span class="cube-face cube-back"></span>
+                <span class="cube-face cube-right"></span><span class="cube-face cube-left"></span>
+                <span class="cube-face cube-top"></span><span class="cube-face cube-bottom"></span>
+              </div>
+            </div>
+            <span class="art-axis axis-a"></span><span class="art-axis axis-b"></span>
+            <span class="art-coordinate-tag">3D / MODEL</span>
+          </div>
+          <h3>Computer Science<br>&amp; IT</h3>
+          <p>Technology-focused thinking for solving problems, supporting systems, and building a strong digital foundation.</p>
+          <span class="card-tag">SYSTEMS · TECHNOLOGY</span>
+        </article>
+        <article class="expertise-card featured-card">
+          <div class="card-top"><span class="card-number">02</span><span class="card-symbol" aria-hidden="true">⌁</span></div>
+          <div class="card-art card-art-auto" aria-hidden="true">
+            <div class="cad-part">
+              <span class="cad-top"></span><span class="cad-front"></span><span class="cad-side"></span>
+              <span class="cad-hole"></span>
+            </div>
+            <span class="cad-dimension dimension-width"></span><span class="cad-dimension dimension-height"></span>
+            <span class="cad-tick tick-one"></span><span class="cad-tick tick-two"></span>
+            <span class="art-coordinate-tag">X / Y / Z</span>
+          </div>
+          <h3>AutoCAD<br>Expertise</h3>
+          <p>Confident computer-aided design skills for accurate technical drawings and clear design communication.</p>
+          <span class="card-tag">DRAFTING · PRECISION</span>
+        </article>
+        <article class="expertise-card">
+          <div class="card-top"><span class="card-number">03</span><span class="card-symbol" aria-hidden="true">◇</span></div>
+          <div class="card-art card-art-free" aria-hidden="true">
+            <div class="free-part">
+              <span class="free-base"></span><span class="free-column"></span>
+              <span class="free-arm"></span><span class="free-cap"></span>
+            </div>
+            <span class="free-orbit orbit-x"></span><span class="free-orbit orbit-y"></span>
+            <span class="art-coordinate-tag">PARAMETRIC / 01</span>
+          </div>
+          <h3>FreeCAD<br>Expertise</h3>
+          <p>Parametric 3D modeling and open-source CAD workflows, from shaping an idea to refining its details.</p>
+          <span class="card-tag">3D · PARAMETRIC DESIGN</span>
+        </article>
       </div>
     </section>
 
-    <section id="links" class="links-section">
-      <div class="section-header">
-        <h2><i class="fa-solid fa-link"></i> Connect With Me</h2>
-      </div>
-      <div class="links-grid">
-        <a href="https://github.com" target="_blank" class="link-card github">
-          <div class="icon">
-            <i class="fa-brands fa-github"></i>
-          </div>
-          <span>GitHub</span>
-        </a>
-        <a href="https://linkedin.com" target="_blank" class="link-card linkedin">
-          <div class="icon">
-            <i class="fa-brands fa-linkedin-in"></i>
-          </div>
-          <span>LinkedIn</span>
-        </a>
-        <a href="https://x.com" target="_blank" class="link-card twitter">
-          <div class="icon">
-            <i class="fa-brands fa-twitter"></i>
-          </div>
-          <span>Twitter/X</span>
-        </a>
-        <a href="https://instagram.com" target="_blank" class="link-card instagram">
-          <div class="icon">
-            <i class="fa-brands fa-instagram"></i>
-          </div>
-          <span>Instagram</span>
-        </a>
-        <a href="https://your-blog.com" target="_blank" class="link-card blog">
-          <div class="icon">
-            <i class="fa-solid fa-rss"></i>
-          </div>
-          <span>Blog</span>
-        </a>
+    <section class="opportunities section-wrap" id="opportunities" aria-labelledby="opportunities-title">
+      <div class="opportunity-panel">
+        <div class="opportunity-copy">
+          <div class="section-kicker"><span>04</span> WHAT'S NEXT</div>
+          <h2 id="opportunities-title">Good work starts<br>with a conversation.</h2>
+          <p>Exploring professional opportunities in computer science, IT, and CAD—or looking for a skilled collaborator? Let’s make the next move count.</p>
+          <a class="button button-light" href="#contact">Discuss an opportunity <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="opportunity-visual" aria-hidden="true">
+          <div class="visual-ring ring-a"></div>
+          <div class="visual-ring ring-b"></div>
+          <div class="visual-axis axis-x"></div>
+          <div class="visual-axis axis-y"></div>
+          <span class="visual-coordinate">X 042.8<br>Y 018.6</span>
+          <span class="visual-mark">+</span>
+        </div>
+        <div class="opportunity-index">AVAILABLE FOR THE RIGHT OPPORTUNITY <span></span></div>
       </div>
     </section>
 
-    <section id="projects" class="projects-section">
-      <div class="section-header">
-        <h2><i class="fa-solid fa-briefcase"></i> Featured Projects</h2>
-      </div>
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-image">
-            <i class="fa-solid fa-code"></i>
-          </div>
-          <h3>Web Projects</h3>
-          <p>Coming soon...</p>
+    <section class="careers section-wrap" id="careers" aria-labelledby="careers-title">
+      <div class="career-intro">
+        <div class="career-heading">
+          <div class="section-kicker"><span>05</span> CAREER PATHWAYS</div>
+          <h2 id="careers-title">Find your place<br>in technology.</h2>
+          <p>Explore professional roles across IT and computer science. Each path combines practical problem-solving with skills you can continue to grow.</p>
         </div>
-        <div class="project-card">
-          <div class="project-image">
-            <i class="fa-solid fa-database"></i>
+        <div class="keyboard-visual" aria-hidden="true">
+          <div class="keyboard-screen">
+            <span class="screen-prompt">PROFEXAH / CAREER.EXE</span>
+            <span class="screen-command">MAKE IT WORK<span class="typing-cursor"></span></span>
           </div>
-          <h3>Data Projects</h3>
-          <p>Coming soon...</p>
+          <div class="keyboard">
+            <span class="key key-1">CTRL</span><span class="key">ALT</span><span class="key key-2">CODE</span><span class="key">SYS</span>
+            <span class="key">01</span><span class="key key-3">BUILD</span><span class="key">↵</span><span class="key key-4">→</span>
+            <span class="key key-wide">SPACE / CREATE</span><span class="key">↗</span><span class="key">ESC</span>
+          </div>
+          <span class="keyboard-caption">INPUT / IDEAS INTO IMPACT</span>
         </div>
       </div>
-    </section>
 
-    <section id="career" class="career-section">
-      <div class="section-header">
-        <h2><i class="fa-solid fa-briefcase"></i> Computer Science & IT Career Opportunities</h2>
-      </div>
       <div class="career-grid">
-        <div class="career-category">
-          <h3>💻 Web Development</h3>
-          <ul>
-            <li><a href="https://linkedin.com/jobs/search/?keywords=web%20developer" target="_blank">Web Developer</a></li>
-            <li><a href="https://indeed.com/q-web-developer-jobs" target="_blank">Junior Front-end Developer</a></li>
-            <li><a href="https://glassdoor.com/Job/web-developer-jobs-SRCH_KO0" target="_blank">Full Stack Developer</a></li>
-          </ul>
-        </div>
-        <div class="career-category">
-          <h3>📊 Data & Analytics</h3>
-          <ul>
-            <li><a href="https://linkedin.com/jobs/search/?keywords=data%20analyst" target="_blank">Data Analyst</a></li>
-            <li><a href="https://indeed.com/q-data-analyst-jobs" target="_blank">Business Intelligence Analyst</a></li>
-            <li><a href="https://glassdoor.com/Job/data-analyst-jobs-SRCH_KO0" target="_blank">Data Scientist</a></li>
-          </ul>
-        </div>
-        <div class="career-category">
-          <h3>🖥️ Software Engineering</h3>
-          <ul>
-            <li><a href="https://linkedin.com/jobs/search/?keywords=software%20engineer" target="_blank">Software Engineer</a></li>
-            <li><a href="https://indeed.com/q-software-engineer-jobs" target="_blank">Backend Developer</a></li>
-            <li><a href="https://glassdoor.com/Job/software-engineer-jobs-SRCH_KO0" target="_blank">Systems Architect</a></li>
-          </ul>
-        </div>
-        <div class="career-category">
-          <h3>🔐 Cybersecurity</h3>
-          <ul>
-            <li><a href="https://linkedin.com/jobs/search/?keywords=cybersecurity%20analyst" target="_blank">Cybersecurity Analyst</a></li>
-            <li><a href="https://indeed.com/q-cybersecurity-jobs" target="_blank">Information Security Specialist</a></li>
-            <li><a href="https://glassdoor.com/Job/cybersecurity-analyst-jobs-SRCH_KO0" target="_blank">Security Engineer</a></li>
-          </ul>
-        </div>
-        <div class="career-category">
-          <h3>📱 Mobile Development</h3>
-          <ul>
-            <li><a href="https://linkedin.com/jobs/search/?keywords=mobile%20developer" target="_blank">Mobile Developer</a></li>
-            <li><a href="https://indeed.com/q-mobile-developer-jobs" target="_blank">iOS/Android Developer</a></li>
-            <li><a href="https://glassdoor.com/Job/mobile-developer-jobs-SRCH_KO0" target="_blank">Cross-platform Developer</a></li>
-          </ul>
-        </div>
-        <div class="career-category">
-          <h3>🌐 DevOps & Cloud</h3>
-          <ul>
-            <li><a href="https://linkedin.com/jobs/search/?keywords=devops%20engineer" target="_blank">DevOps Engineer</a></li>
-            <li><a href="https://indeed.com/q-devops-engineer-jobs" target="_blank">Cloud Infrastructure Engineer</a></li>
-            <li><a href="https://glassdoor.com/Job/devops-engineer-jobs-SRCH_KO0" target="_blank">Site Reliability Engineer</a></li>
-          </ul>
+        <article class="career-card">
+          <a class="career-card-link" href="#career-detail-view" data-career="software-developer">
+            <span class="career-index">PATH / 01</span>
+            <h3>Software Developer</h3>
+            <p>Design, build, test, and maintain applications that solve user or business problems.</p>
+            <div class="career-card-summary"><strong>Typical work</strong><span>Writing code, reviewing changes, debugging, and collaborating with product or engineering teams.</span></div>
+            <div class="career-skills"><span>Programming</span><span>Testing</span><span>Problem-solving</span></div>
+            <span class="career-open">View career details <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+        <article class="career-card">
+          <a class="career-card-link" href="#career-detail-view" data-career="it-support">
+            <span class="career-index">PATH / 02</span>
+            <h3>IT Support Specialist</h3>
+            <p>Help people use technology reliably by diagnosing and resolving day-to-day issues.</p>
+            <div class="career-card-summary"><strong>Typical work</strong><span>Troubleshooting devices and software, managing service requests, and documenting solutions.</span></div>
+            <div class="career-skills"><span>Troubleshooting</span><span>Communication</span><span>IT fundamentals</span></div>
+            <span class="career-open">View career details <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+        <article class="career-card">
+          <a class="career-card-link" href="#career-detail-view" data-career="systems-administrator">
+            <span class="career-index">PATH / 03</span>
+            <h3>Systems Administrator</h3>
+            <p>Keep an organization’s computers, accounts, and core services secure and available.</p>
+            <div class="career-card-summary"><strong>Typical work</strong><span>Managing user access, updates, backups, system health, and operational documentation.</span></div>
+            <div class="career-skills"><span>Operating systems</span><span>Automation</span><span>Reliability</span></div>
+            <span class="career-open">View career details <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+        <article class="career-card">
+          <a class="career-card-link" href="#career-detail-view" data-career="cybersecurity-analyst">
+            <span class="career-index">PATH / 04</span>
+            <h3>Cybersecurity Analyst</h3>
+            <p>Help protect systems and information by identifying risks and responding to security events.</p>
+            <div class="career-card-summary"><strong>Typical work</strong><span>Reviewing alerts, investigating activity, supporting security controls, and reporting findings.</span></div>
+            <div class="career-skills"><span>Risk awareness</span><span>Analysis</span><span>Security basics</span></div>
+            <span class="career-open">View career details <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+        <article class="career-card">
+          <a class="career-card-link" href="#career-detail-view" data-career="data-analyst">
+            <span class="career-index">PATH / 05</span>
+            <h3>Data Analyst</h3>
+            <p>Turn datasets into clear evidence that helps teams make informed decisions.</p>
+            <div class="career-card-summary"><strong>Typical work</strong><span>Cleaning data, querying sources, checking trends, and communicating insights with visualizations.</span></div>
+            <div class="career-skills"><span>SQL</span><span>Spreadsheets</span><span>Data visualization</span></div>
+            <span class="career-open">View career details <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+        <article class="career-card">
+          <a class="career-card-link" href="#career-detail-view" data-career="network-cloud-engineer">
+            <span class="career-index">PATH / 06</span>
+            <h3>Network &amp; Cloud Engineer</h3>
+            <p>Connect and operate the infrastructure that lets users and services communicate.</p>
+            <div class="career-card-summary"><strong>Typical work</strong><span>Configuring networks or cloud resources, monitoring performance, and improving resilience.</span></div>
+            <div class="career-skills"><span>Networking</span><span>Cloud platforms</span><span>Infrastructure</span></div>
+            <span class="career-open">View career details <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+        <article class="career-card career-card-featured">
+          <a class="career-card-link" href="#career-detail-view" data-career="cad-designer">
+            <span class="career-index">PATH / 07</span>
+            <h3>CAD Designer / Drafter</h3>
+            <p>Translate design requirements into accurate technical drawings and 3D models.</p>
+            <div class="career-card-summary"><strong>Typical work</strong><span>Building and revising drawings, organizing design files, and coordinating with project teams.</span></div>
+            <div class="career-skills"><span>AutoCAD</span><span>FreeCAD</span><span>Technical drawing</span></div>
+            <span class="career-open">View career details <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+      </div>
+
+      <div class="career-detail-view" id="career-detail-view" hidden aria-labelledby="career-detail-title">
+        <a class="career-back" href="#careers"><span aria-hidden="true">←</span> All career paths</a>
+        <header class="career-detail-header">
+          <div class="section-kicker"><span id="career-detail-index"></span> CAREER DEEP DIVE</div>
+          <h2 id="career-detail-title" tabindex="-1"></h2>
+          <p id="career-detail-summary"></p>
+        </header>
+        <div class="career-detail-layout">
+          <section class="career-detail-panel career-role-panel" aria-labelledby="role-focus-heading">
+            <div class="detail-label">THE ROLE</div>
+            <h3 id="role-focus-heading">What the job is about</h3>
+            <p id="career-detail-focus"></p>
+            <h4>Typical responsibilities</h4>
+            <ul id="career-responsibilities" class="detail-list"></ul>
+            <h4>Tools and concepts</h4>
+            <div id="career-tools" class="career-skills"></div>
+          </section>
+          <section class="career-detail-panel career-process-panel" aria-labelledby="career-process-heading">
+            <div class="detail-label">HOW THE WORK GETS DONE</div>
+            <h3 id="career-process-heading">A practical workflow</h3>
+            <ol id="career-workflow" class="workflow-list"></ol>
+          </section>
+          <section class="career-detail-panel career-prep-panel" aria-labelledby="career-prep-heading">
+            <div class="detail-label">BUILD YOUR FOUNDATION</div>
+            <h3 id="career-prep-heading">How to prepare</h3>
+            <ol id="career-preparation" class="preparation-list"></ol>
+            <p class="career-note">Role requirements vary by employer, industry, and level. Treat these as practical starting points, and always follow your team’s procedures and applicable standards.</p>
+          </section>
         </div>
       </div>
     </section>
 
-    <section id="blog" class="blog-section">
-      <div class="section-header">
-        <h2><i class="fa-solid fa-blog"></i> My Blog</h2>
+    <section class="products section-wrap" id="products" aria-labelledby="products-title">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker"><span>06</span> THE SHOP</div>
+          <h2 id="products-title">Useful things, coming soon.</h2>
+        </div>
+        <span class="coming-badge"><span class="status-dot"></span> SHOP IN PROGRESS</span>
       </div>
-      <div class="blog-grid">
-        <article class="blog-card">
-          <div class="blog-image">
-            <i class="fa-solid fa-code"></i>
-          </div>
-          <div class="blog-content">
-            <span class="blog-category">Web Development</span>
-            <h3><a href="#">Building Modern Websites with HTML5 & CSS3</a></h3>
-            <p>Learn the fundamentals of creating responsive, beautiful websites from scratch.</p>
-            <span class="blog-date">March 15, 2024</span>
-          </div>
-        </article>
-        <article class="blog-card">
-          <div class="blog-image">
-            <i class="fa-solid fa-database"></i>
-          </div>
-          <div class="blog-content">
-            <span class="blog-category">Data Science</span>
-            <h3><a href="#">Introduction to Data Visualization with Python</a></h3>
-            <p>A comprehensive guide to visualizing data insights effectively.</p>
-            <span class="blog-date">February 28, 2024</span>
-          </div>
-        </article>
-        <article class="blog-card">
-          <div class="blog-image">
-            <i class="fa-solid fa-shield-halved"></i>
-          </div>
-          <div class="blog-content">
-            <span class="blog-category">Cybersecurity</span>
-            <h3><a href="#">Essential Cybersecurity Practices for 2024</a></h3>
-            <p>Protecting your digital presence in today's threat landscape.</p>
-            <span class="blog-date">February 10, 2024</span>
-          </div>
-        </article>
-        <article class="blog-card">
-          <div class="blog-image">
-            <i class="fa-solid fa-mobile-screen-button"></i>
-          </div>
-          <div class="blog-content">
-            <span class="blog-category">Mobile Development</span>
-            <h3><a href="#">Getting Started with React Native</a></h3>
-            <p>Build native mobile apps using React Native framework.</p>
-            <span class="blog-date">January 22, 2024</span>
-          </div>
-        </article>
+      <div class="product-placeholder">
+        <div class="product-icon" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="product-copy">
+          <span class="product-label">PROFEXAH / STORE</span>
+          <h3>A new collection is taking shape.</h3>
+          <p>Products and details will be shared here soon. Check back to see what’s next.</p>
+        </div>
+        <span class="product-stamp" aria-hidden="true">COMING<br>SOON</span>
       </div>
     </section>
+
+    <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <div class="section-kicker"><span>07</span> START A CONVERSATION</div>
+        <h2 id="contact-title">Let’s build<br><span>what’s next.</span></h2>
+        <p>Open to opportunities and collaboration across IT support, cybersecurity, CAD design, and technical projects.</p>
+        <a class="button button-primary contact-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Muyacharles42%40gmail.com" target="_blank" rel="noopener noreferrer">Email Charles <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contact-decoration" aria-hidden="true">PX<span>.</span></div>
+    </section>
+
   </main>
 
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-logo">PROFEXAH</div>
-      <ul class="footer-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#links">Links</a></li>
-        <li><a href="#projects">Projects</a></li>
-      </ul>
-      <p>&copy; 2024 PROFEXAH. All rights reserved.</p>
-    </div>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span>PROFE<span class="brand-accent">X</span>AH</span>
+    </a>
+    <p>Computer science. IT. CAD.</p>
+    <nav class="footer-legal" aria-label="Legal">
+      <button class="footer-legal-button" type="button" data-open-dialog="terms-dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3.75h7l4 4v12.5H7zM14 3.75v4h4M10 12h5M10 15.5h5"/></svg>
+        <span>Terms &amp; Conditions</span>
+      </button>
+      <button class="footer-legal-button" type="button" data-open-dialog="cookies-dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19.7 13.1A8.2 8.2 0 0 1 10.9 4.3 8.5 8.5 0 1 0 19.7 13.1Z"/><path d="M14 3.4v.1M18.5 6.2v.1M20.2 10h.1M8.2 11.5v.1M12 16v.1"/></svg>
+        <span>Cookies</span>
+      </button>
+    </nav>
+    <span class="copyright">© <span id="current-year"></span> PROFEXAH</span>
   </footer>
+
+  <dialog class="legal-dialog" id="terms-dialog" aria-labelledby="terms-title">
+    <div class="dialog-panel">
+      <header class="dialog-header">
+        <div>
+          <div class="section-kicker">SITE INFORMATION</div>
+          <h2 id="terms-title">Terms &amp; Conditions</h2>
+        </div>
+        <button class="dialog-close" type="button" aria-label="Close Terms and Conditions dialog" data-close-dialog>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <div class="dialog-content">
+        <p class="dialog-intro">These terms cover the current PROFEXAH portfolio website and its informational content.</p>
+        <div class="dialog-legal-grid">
+          <article class="legal-card">
+            <h3>Using this website</h3>
+            <p>This site presents professional experience, projects, career information, and upcoming products. Content may be updated or removed as the site develops.</p>
+          </article>
+          <article class="legal-card">
+            <h3>Technical information</h3>
+            <p>IT, cybersecurity, and CAD content is general information, not a substitute for project-specific professional advice or review. Verify designs, configurations, and requirements before relying on them. Only perform security work in systems you are authorized to access.</p>
+          </article>
+          <article class="legal-card">
+            <h3>Content and ownership</h3>
+            <p>Unless otherwise stated, original site content and artwork belong to the site owner. Product names and third-party marks belong to their respective owners. Do not republish original material without permission, except where applicable law allows.</p>
+          </article>
+          <article class="legal-card">
+            <h3>External services and links</h3>
+            <p>External sites are operated by others and have their own terms and privacy practices. This site also requests font files from Google Fonts; your browser connects to Google to retrieve those files.</p>
+          </article>
+          <article class="legal-card">
+            <h3>Products and future sales</h3>
+            <p>The shop is not currently accepting orders or payments. Product availability, pricing, delivery, returns, and other purchase terms will be provided before any products are offered for sale.</p>
+          </article>
+          <article class="legal-card">
+            <h3>Changes and contact</h3>
+            <p>These website terms may be updated as the site changes. For questions about this site, contact <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Muyacharles42%40gmail.com" target="_blank" rel="noopener noreferrer">Muyacharles42@gmail.com</a>.</p>
+          </article>
+        </div>
+        <p class="legal-disclaimer">These are general website terms, not jurisdiction-specific legal advice. Have them reviewed for applicable local requirements before launching sales or contracted services.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="legal-dialog" id="cookies-dialog" aria-labelledby="cookies-title">
+    <div class="dialog-panel">
+      <header class="dialog-header">
+        <div>
+          <div class="section-kicker">COOKIE NOTICE</div>
+          <h2 id="cookies-title">Cookies on this site</h2>
+        </div>
+        <button class="dialog-close" type="button" aria-label="Close Cookie Notice dialog" data-close-dialog>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <div class="dialog-content">
+        <p class="dialog-intro">The site currently uses one essential preference cookie.</p>
+        <article class="legal-card">
+          <h3>Remembering this notice</h3>
+          <p>When you continue, the site stores a cookie named <code>profexah_cookie_notice</code> for 180 days so this notice stays dismissed on this browser. It is limited to this site and is not used to track you across other websites.</p>
+          <p>No analytics or advertising cookies are currently used. Google Fonts is loaded from Google’s servers as described in the Terms &amp; Conditions. If optional cookies or other tracking tools are added later, this notice and your choices should be updated first.</p>
+        </article>
+        <button class="button button-primary cookie-dialog-continue" id="cookie-dialog-continue" type="button">Continue with essential cookies</button>
+      </div>
+    </div>
+  </dialog>
+
+  <aside class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-banner-title" hidden>
+    <div class="cookie-copy">
+      <h2 id="cookie-banner-title">Cookie notice</h2>
+      <p>This site uses an essential cookie to remember that you dismissed this notice. No analytics or advertising cookies are used.</p>
+      <button class="cookie-details-link" type="button" data-open-dialog="cookies-dialog">Read the cookie details</button>
+    </div>
+    <button class="button button-primary cookie-dismiss" id="cookie-dismiss" type="button">Continue with essential cookies</button>
+  </aside>
 
   <script src="script.js"></script>
 </body>
