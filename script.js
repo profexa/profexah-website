@@ -1,4 +1,23 @@
 document.addEventListener("DOMContentLoaded", () => {
+  const heroArt = document.querySelector(".hero-art");
+  const supportsHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (supportsHover && !prefersReducedMotion) {
+    heroArt.addEventListener("pointermove", (event) => {
+      const bounds = heroArt.getBoundingClientRect();
+      const horizontal = (event.clientX - bounds.left) / bounds.width - 0.5;
+      const vertical = (event.clientY - bounds.top) / bounds.height - 0.5;
+      heroArt.style.setProperty("--tilt-x", `${vertical * -10}deg`);
+      heroArt.style.setProperty("--tilt-y", `${horizontal * 10}deg`);
+    });
+
+    heroArt.addEventListener("pointerleave", () => {
+      heroArt.style.setProperty("--tilt-x", "0deg");
+      heroArt.style.setProperty("--tilt-y", "0deg");
+    });
+  }
+
   const menuToggle = document.querySelector(".menu-toggle");
   const navigation = document.querySelector(".primary-nav");
   const navigationLinks = navigation.querySelectorAll("a");
@@ -16,6 +35,56 @@ document.addEventListener("DOMContentLoaded", () => {
       menuToggle.setAttribute("aria-label", "Open navigation");
       navigation.classList.remove("is-open");
     });
+  });
+
+  const tabOverlay = document.querySelector("#tab-overlay");
+  const tabOverlayTitle = document.querySelector("#tab-overlay-title");
+  const tabOverlayContent = document.querySelector("#tab-overlay-content");
+  const tabOverlayClose = document.querySelector(".tab-overlay-close");
+  const tabLabels = {
+    "#resume": "Professional Profile",
+    "#expertise": "Areas of Expertise",
+    "#opportunities": "Opportunities",
+    "#careers": "Career Pathways",
+    "#products": "Products",
+    "#contact": "Get in Touch"
+  };
+
+  function closeTabOverlay() {
+    if (typeof tabOverlay.close === "function") {
+      tabOverlay.close();
+    } else {
+      tabOverlay.removeAttribute("open");
+    }
+  }
+
+  navigationLinks.forEach((link) => {
+    if (!link.hash) return;
+    link.addEventListener("click", (event) => {
+      const source = document.querySelector(link.hash);
+      if (!source || !tabLabels[link.hash]) return;
+      event.preventDefault();
+
+      const clone = source.cloneNode(true);
+      clone.removeAttribute("id");
+      clone.querySelectorAll("[id]").forEach((element) => element.removeAttribute("id"));
+      clone.querySelectorAll("[aria-labelledby]").forEach((element) => element.removeAttribute("aria-labelledby"));
+
+      tabOverlayTitle.textContent = tabLabels[link.hash];
+      tabOverlayContent.replaceChildren(clone);
+      tabOverlayContent.scrollTo({ top: 0 });
+
+      if (typeof tabOverlay.showModal === "function") {
+        tabOverlay.showModal();
+      } else {
+        tabOverlay.setAttribute("open", "");
+      }
+    });
+  });
+
+  tabOverlayClose.addEventListener("click", closeTabOverlay);
+  tabOverlay.addEventListener("click", (event) => {
+    if (event.target === tabOverlay) closeTabOverlay();
   });
 
   const professionalContact = document.querySelector(".resume-email");
