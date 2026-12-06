@@ -47,6 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "#opportunities": "Opportunities",
     "#careers": "Career Pathways",
     "#products": "Products",
+    "#airtime": "Airtime Top-Up",
     "#contact": "Get in Touch"
   };
 
@@ -85,6 +86,15 @@ document.addEventListener("DOMContentLoaded", () => {
   tabOverlayClose.addEventListener("click", closeTabOverlay);
   tabOverlay.addEventListener("click", (event) => {
     if (event.target === tabOverlay) closeTabOverlay();
+  });
+
+  document.addEventListener("change", (event) => {
+    if (!event.target.matches('input[name="airtime-payment"]')) return;
+    const form = event.target.closest(".airtime-form");
+    const mpesaPhone = form.querySelector(".mpesa-number-row");
+    const isMpesa = event.target.value === "mpesa";
+    mpesaPhone.hidden = !isMpesa;
+    mpesaPhone.querySelector("input").required = isMpesa;
   });
 
   const professionalContact = document.querySelector(".resume-email");

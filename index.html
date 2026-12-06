@@ -28,6 +28,7 @@
       <a href="#opportunities">Opportunities</a>
       <a href="#careers">Careers</a>
       <a href="#products">Products</a>
+      <a href="#airtime">Airtime</a>
       <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Website</a>
       <a class="nav-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
     </nav>
@@ -456,6 +457,92 @@
           <p>Products and details will be shared here soon. Check back to see what’s next.</p>
         </div>
         <span class="product-stamp" aria-hidden="true">COMING<br>SOON</span>
+      </div>
+    </section>
+
+    <section class="airtime-section section-wrap" id="airtime" aria-labelledby="airtime-title">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker"><span>07</span> AIRTIME TOP-UP</div>
+          <h2 id="airtime-title">Keep your phone connected.</h2>
+        </div>
+        <span class="airtime-status"><span class="status-dot"></span> INTEGRATION SETUP</span>
+      </div>
+
+      <div class="airtime-layout">
+        <form class="airtime-form" aria-label="Airtime top-up details">
+          <div class="airtime-form-heading">
+            <span class="product-label">PROFEXAH / AIRTIME</span>
+            <h3>Top-up details</h3>
+            <p>Choose the recipient and payment method. No payment or recharge is processed yet.</p>
+          </div>
+
+          <label class="airtime-field">
+            <span>Recipient phone number</span>
+            <input name="recipientPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+254 7XX XXX XXX" required>
+            <small>Enter the number that should receive airtime.</small>
+          </label>
+
+          <div class="airtime-field-row">
+            <label class="airtime-field">
+              <span>Country</span>
+              <select name="country" required>
+                <option value="KE" selected>Kenya (KE)</option>
+              </select>
+            </label>
+            <label class="airtime-field">
+              <span>Mobile network</span>
+              <select name="network" required>
+                <option value="" selected disabled>Choose a network</option>
+                <option value="safaricom">Safaricom</option>
+                <option value="airtel">Airtel</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="airtime-field airtime-amount-field">
+            <span>Amount (KES)</span>
+            <span class="airtime-amount-input"><span>KES</span><input name="amount" type="number" min="10" step="1" inputmode="decimal" placeholder="100" required></span>
+          </label>
+
+          <fieldset class="payment-methods">
+            <legend>Payment method</legend>
+            <label class="payment-method-card">
+              <input type="radio" name="airtime-payment" value="mpesa" checked>
+              <span class="payment-method-icon payment-method-mpesa" aria-hidden="true">M</span>
+              <span class="payment-method-copy"><strong>M-Pesa</strong><small>STK Push</small></span>
+              <span class="payment-method-check" aria-hidden="true"></span>
+            </label>
+            <label class="payment-method-card">
+              <input type="radio" name="airtime-payment" value="binance">
+              <span class="payment-method-icon payment-method-binance" aria-hidden="true">B</span>
+              <span class="payment-method-copy"><strong>Binance Pay</strong><small>Hosted checkout</small></span>
+              <span class="payment-method-check" aria-hidden="true"></span>
+            </label>
+          </fieldset>
+
+          <label class="airtime-field mpesa-number-row">
+            <span>M-Pesa payment number</span>
+            <input name="mpesaPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+254 7XX XXX XXX" required>
+            <small>The number that receives the secure STK Push prompt.</small>
+          </label>
+
+          <button class="button button-primary airtime-submit" type="button" disabled>Checkout not available yet</button>
+          <p class="airtime-form-footnote">We’ll enable checkout after payment and airtime provider accounts are approved and the secure API is deployed.</p>
+        </form>
+
+        <aside class="airtime-info">
+          <span class="airtime-info-mark" aria-hidden="true">PX</span>
+          <span class="product-label">SECURE CHECKOUT / IN PROGRESS</span>
+          <h3>Built for safe top-ups.</h3>
+          <p>Payments will be confirmed by provider callbacks before Reloadly is asked to send airtime. Payment credentials will stay on the server, never in this page.</p>
+          <div class="airtime-provider-list">
+            <div><span class="provider-indicator provider-mpesa"></span><span><strong>M-Pesa Daraja</strong><small>STK Push payment confirmation</small></span><b>SETUP</b></div>
+            <div><span class="provider-indicator provider-binance"></span><span><strong>Binance Pay</strong><small>Hosted crypto checkout confirmation</small></span><b>SETUP</b></div>
+            <div><span class="provider-indicator provider-reloadly"></span><span><strong>Reloadly</strong><small>Supported countries, operators and top-ups</small></span><b>SETUP</b></div>
+          </div>
+          <p class="airtime-country-note">Country and network availability will be loaded from the airtime provider when the backend is connected. Kenya is shown as a preview.</p>
+        </aside>
       </div>
     </section>
 
